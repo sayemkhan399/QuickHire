@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "title": "Social Media Assistant",
+    "company": "Nomad",
+    "location": "Paris, France",
+    "category": "Marketing",
+    "type": "Full-Time",
+    "salary": "$800 - $1200",
+    "experience": "1-2 Years",
+    "logo": "https://logo.clearbit.com/nomad.com",
+    "created_at": "2026-02-01",
+    "description": "We are looking for a talented Social Media Assistant to manage and grow our online presence across all major social platforms. You will work closely with the marketing team to create engaging content, monitor analytics, and engage with our community.",
+    "responsibilities": [
+      "Manage and schedule social media posts across platforms",
+      "Create engaging content (text, images, videos)",
+      "Monitor social media channels and respond to comments",
+      "Track and report on social media analytics",
+      "Collaborate with marketing team on campaigns",
+      "Stay up-to-date with social media trends"
+    ],
+    "requirements": [
+      "1+ years of experience in social media management",
+      "Strong written and verbal communication skills",
+      "Experience with tools like Hootsuite or Buffer",
+      "Knowledge of SEO and web traffic metrics",
+      "Creative mindset with attention to detail",
+      "Bachelor's degree in Marketing or related field"
+    ],
+    "benefits": [
+      "Competitive salary",
+      "Remote work options",
+      "Health insurance",
+      "Annual learning budget",
+      "Flexible working hours"
+    ],
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 2,
+    "title": "Brand Designer",
+    "company": "Dropbox",
+    "location": "San Francisco, USA",
+    "category": "Design",
+    "type": "Full-Time",
+    "salary": "$1500 - $2500",
+    "experience": "3-5 Years",
+    "logo": "https://logo.clearbit.com/dropbox.com",
+    "created_at": "2026-02-05",
+    "description": "Dropbox is seeking a creative Brand Designer to shape and evolve our visual identity. You will be responsible for creating stunning visual assets that communicate our brand story across digital and print media.",
+    "responsibilities": [
+      "Develop and maintain brand guidelines",
+      "Design marketing materials and digital assets",
+      "Collaborate with product and marketing teams",
+      "Create visual concepts for campaigns",
+      "Ensure brand consistency across all channels",
+      "Present design concepts to stakeholders"
+    ],
+    "requirements": [
+      "3+ years of brand design experience",
+      "Proficiency in Figma, Adobe Creative Suite",
+      "Strong portfolio showcasing brand work",
+      "Understanding of typography and color theory",
+      "Experience with motion graphics is a plus",
+      "Excellent communication and presentation skills"
+    ],
+    "benefits": [
+      "Competitive salary + equity",
+      "Full remote flexibility",
+      "Premium health & dental insurance",
+      "Home office stipend",
+      "Unlimited PTO"
+    ],
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 3,
+    "title": "Interactive Developer",
+    "company": "Terraform",
+    "location": "Hamburg, Germany",
+    "category": "Engineering",
+    "type": "Full-Time",
+    "salary": "$2000 - $3500",
+    "experience": "2-4 Years",
+    "logo": "https://logo.clearbit.com/terraform.io",
+    "created_at": "2026-02-10",
+    "description": "We are looking for an Interactive Developer who is passionate about building immersive web experiences. You will work on cutting-edge interactive projects using modern web technologies and creative coding tools.",
+    "responsibilities": [
+      "Build interactive web experiences using JavaScript and WebGL",
+      "Collaborate with designers to implement creative visions",
+      "Optimize performance for smooth animations",
+      "Write clean, maintainable code",
+      "Research and implement new web technologies",
+      "Participate in code reviews and technical discussions"
+    ],
+    "requirements": [
+      "2+ years of frontend/interactive development",
+      "Proficiency in JavaScript, Three.js, or GSAP",
+      "Experience with React or Vue",
+      "Strong understanding of web performance",
+      "Portfolio with interactive/creative projects",
+      "Ability to work in an Agile environment"
+    ],
+    "benefits": [
+      "Competitive salary",
+      "Hybrid work model",
+      "30 days paid vacation",
+      "Conference and training budget",
+      "Relocation assistance"
+    ],
+    "tags": ["Engineering", "Developer"]
+  },
+  {
+    "id": 4,
+    "title": "HR Manager",
+    "company": "Webflow",
+    "location": "Lucerne, Switzerland",
+    "category": "Management",
+    "type": "Full-Time",
+    "salary": "$2500 - $4000",
+    "experience": "5+ Years",
+    "logo": "https://logo.clearbit.com/webflow.com",
+    "created_at": "2026-02-15",
+    "description": "Webflow is looking for an experienced HR Manager to lead our people operations. You will oversee recruitment, employee relations, performance management, and culture initiatives across our growing team.",
+    "responsibilities": [
+      "Lead end-to-end recruitment processes",
+      "Develop and implement HR policies and procedures",
+      "Manage employee onboarding and offboarding",
+      "Handle employee relations and conflict resolution",
+      "Drive performance review cycles",
+      "Champion company culture and DEI initiatives"
+    ],
+    "requirements": [
+      "5+ years of HR management experience",
+      "Knowledge of Swiss labor law",
+      "Experience with HRIS systems",
+      "Strong interpersonal and communication skills",
+      "HR certification (SHRM or equivalent) preferred",
+      "Fluency in English; German is a plus"
+    ],
+    "benefits": [
+      "Above-market salary",
+      "Comprehensive benefits package",
+      "Flexible working hours",
+      "Annual team retreats",
+      "Professional development budget"
+    ],
+    "tags": ["Management", "Marketing"]
+  }
+]

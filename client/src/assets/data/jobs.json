@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Email Marketing",
+    "company": "Revolut",
+    "location": "Madrid, Spain",
+    "type": "Full Time",
+    "description": "Revolut is looking for Email Marketing to help team ma ...",
+    "tags": ["Marketing", "Design"],
+    "logo": "https://logo.clearbit.com/revolut.com"
+  },
+  {
+    "id": 2,
+    "title": "Brand Designer",
+    "company": "Dropbox",
+    "location": "San Fransisco, US",
+    "type": "Full Time",
+    "description": "Dropbox is looking for Brand Designer to help the team t ...",
+    "tags": ["Design", "Business"],
+    "logo": "https://logo.clearbit.com/dropbox.com"
+  },
+  {
+    "id": 3,
+    "title": "Email Marketing",
+    "company": "Pitch",
+    "location": "Berlin, Germany",
+    "type": "Full Time",
+    "description": "Pitch is looking for Customer Manager to join marketing t ...",
+    "tags": ["Marketing"],
+    "logo": "https://logo.clearbit.com/pitch.com"
+  },
+  {
+    "id": 4,
+    "title": "Visual Designer",
+    "company": "Blinklist",
+    "location": "Granada, Spain",
+    "type": "Full Time",
+    "description": "Blinklist is looking for Visual Designer to help team desi ...",
+    "tags": ["Design"],
+    "logo": "https://logo.clearbit.com/blinkist.com"
+  },
+  {
+    "id": 5,
+    "title": "Product Designer",
+    "company": "ClassPass",
+    "location": "Manchester, UK",
+    "type": "Full Time",
+    "description": "ClassPass is looking for Product Designer to help us ...",
+    "tags": ["Marketing", "Design"],
+    "logo": "https://logo.clearbit.com/classpass.com"
+  },
+  {
+    "id": 6,
+    "title": "Lead Designer",
+    "company": "Canva",
+    "location": "Ontario, Canada",
+    "type": "Full Time",
+    "description": "Canva is looking for Lead Engineer to help develop n ...",
+    "tags": ["Design", "Business"],
+    "logo": "https://logo.clearbit.com/canva.com"
+  },
+  {
+    "id": 7,
+    "title": "Brand Strategist",
+    "company": "GoDaddy",
+    "location": "Marseille, France",
+    "type": "Full Time",
+    "description": "GoDaddy is looking for Brand Strategist to join the team...",
+    "tags": ["Marketing"],
+    "logo": "https://logo.clearbit.com/godaddy.com"
+  },
+  {
+    "id": 8,
+    "title": "Data Analyst",
+    "company": "Twitter",
+    "location": "San Diego, US",
+    "type": "Full Time",
+    "description": "Twitter is looking for Data Analyst to help team desi ...",
+    "tags": ["Technology"],
+    "logo": "https://logo.clearbit.com/twitter.com"
+  }
+]

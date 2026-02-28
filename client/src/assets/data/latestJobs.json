@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Social Media Assistant",
+    "company": "Nomad",
+    "location": "Paris, France",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/nomad.com",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 2,
+    "title": "Social Media Assistant",
+    "company": "Netlify",
+    "location": "Paris, France",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/netlify.com",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 3,
+    "title": "Brand Designer",
+    "company": "Dropbox",
+    "location": "San Francisco, USA",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/dropbox.com",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 4,
+    "title": "Brand Designer",
+    "company": "Maze",
+    "location": "San Francisco, USA",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/maze.co",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 5,
+    "title": "Interactive Developer",
+    "company": "Terraform",
+    "location": "Hamburg, Germany",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/terraform.io",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 6,
+    "title": "Interactive Developer",
+    "company": "Udacity",
+    "location": "Hamburg, Germany",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/udacity.com",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 7,
+    "title": "HR Manager",
+    "company": "Packer",
+    "location": "Lucern, Switzerland",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/packer.io",
+    "tags": ["Marketing", "Design"]
+  },
+  {
+    "id": 8,
+    "title": "HR Manager",
+    "company": "Webflow",
+    "location": "Lucern, Switzerland",
+    "type": "Full-Time",
+    "logo": "https://logo.clearbit.com/webflow.com",
+    "tags": ["Marketing", "Management"]
+  }
+]
