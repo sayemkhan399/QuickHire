@@ -120,6 +120,9 @@ The server requires the following environment variables in a `.env` file:
 
 ---
 
+##Admin
+    gmail: admin@gmail.com
+    password: 123456
 
 
 
